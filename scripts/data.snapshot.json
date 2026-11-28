@@ -1,12 +1,12 @@
 {
-  "repos": 71,
+  "repos": 72,
   "followers": 5,
   "stars": 1,
-  "contributions": 753,
+  "contributions": 755,
   "languages": [
     [
       "TypeScript",
-      25
+      26
     ],
     [
       "HTML / CSS",
@@ -34,7 +34,7 @@
     ]
   ],
   "calendar": {
-    "totalContributions": 753,
+    "totalContributions": 755,
     "months": [
       {
         "name": "Nov",
@@ -2148,6 +2148,11 @@
           {
             "date": "2026-11-27",
             "weekday": 5,
+            "contributionCount": 2
+          },
+          {
+            "date": "2026-11-28",
+            "weekday": 6,
             "contributionCount": 2
           }
         ]
