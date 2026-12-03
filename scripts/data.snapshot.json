@@ -2134,6 +2134,16 @@
             "date": "2026-12-01",
             "weekday": 2,
             "contributionCount": 1
+          },
+          {
+            "date": "2026-12-02",
+            "weekday": 3,
+            "contributionCount": 0
+          },
+          {
+            "date": "2026-12-03",
+            "weekday": 4,
+            "contributionCount": 0
           }
         ]
       }
