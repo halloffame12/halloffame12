@@ -1,12 +1,12 @@
 {
-  "repos": 74,
-  "followers": 6,
+  "repos": 73,
+  "followers": 7,
   "stars": 1,
   "contributions": 758,
   "languages": [
     [
       "TypeScript",
-      27
+      26
     ],
     [
       "HTML / CSS",
@@ -2133,6 +2133,11 @@
           {
             "date": "2026-12-22",
             "weekday": 2,
+            "contributionCount": 0
+          },
+          {
+            "date": "2026-12-23",
+            "weekday": 3,
             "contributionCount": 0
           }
         ]
