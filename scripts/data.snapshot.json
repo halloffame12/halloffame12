@@ -2,7 +2,7 @@
   "repos": 73,
   "followers": 7,
   "stars": 1,
-  "contributions": 758,
+  "contributions": 753,
   "languages": [
     [
       "TypeScript",
@@ -34,7 +34,7 @@
     ]
   ],
   "calendar": {
-    "totalContributions": 758,
+    "totalContributions": 753,
     "months": [
       {
         "name": "Dec",
@@ -2123,6 +2123,11 @@
           {
             "date": "2026-12-27",
             "weekday": 0,
+            "contributionCount": 0
+          },
+          {
+            "date": "2026-12-28",
+            "weekday": 1,
             "contributionCount": 0
           }
         ]
